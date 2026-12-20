@@ -42,3 +42,7 @@ Each company page links to a candidate account by role, round and month. Individ
 [Public study resources](resources.md) · [Suggest a correction or contribute a drill](CONTRIBUTING.md)
 
 Maintained by [Screna AI](https://www.screna.ai/?utm_source=github&utm_medium=referral&utm_campaign=tech_interview_prep&utm_content=readme). We publish interview reports and offer interview practice.
+
+## License
+
+The original code and documentation are available under the [MIT License](LICENSE). Linked third-party material remains subject to its own terms. No trademark rights are granted.
