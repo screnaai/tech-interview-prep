@@ -4,15 +4,24 @@
   <strong><a href="#company-guides">Company Guides</a> &nbsp; · &nbsp; <a href="plans/week.md">7-Day Plan</a> &nbsp; · &nbsp; <a href="#pick-a-round">Coding Drills</a> &nbsp; · &nbsp; <a href="practice/agent.md">AI System Design</a> &nbsp; · &nbsp; <a href="plans/mock.md">Mock Interview</a></strong>
 </p>
 
-## Tech Interview Prep
+# Tech Interview Prep by Screna AI
 
-Pick a company to see what a candidate reported, then try a timed exercise. All drills, tests and scoring guides are free. No account required.
+Explore 120 candidate-reported tech interview experiences from 9 companies. Read the summaries and try the original exercises here for free. Some linked source notes require a Screna account.
 
-**Quick links** &nbsp; [Python starter](starter.py) · [Run tests](#run-the-coding-exercises) · [Study resources](resources.md) · [Contribute](CONTRIBUTING.md)
+**Quick links** &nbsp; [Browse by topic](#practice-by-topic) · [Python starter](starter.py) · [Run tests](#run-the-coding-exercises) · [Study resources](resources.md) · [Contribute](CONTRIBUTING.md)
+
+## Practice by topic
+
+| Interview track | Start here |
+| --- | --- |
+| [Online assessments and coding interviews](guides/online-assessments.md) | 30-minute drill |
+| [AI system design and FDE interviews](guides/ai-system-design.md) | 15-minute whiteboard drill |
+| [SQL, data science and machine learning interviews](guides/sql-data-science.md) | 10-minute SQL drill |
+| [Behavioral interviews and project deep dives](guides/behavioral.md) | 12-minute partner drill |
 
 ## Company guides
 
-**120 candidate reports across 9 companies** · July–November 2026. Choose a company for short summaries, individual source links and practice prompts. The counts describe this collection only.
+July–November 2026. Choose a company for short summaries, individual source links and practice prompts. The counts describe this collection only.
 
 | Company | Reports | Topics to explore |
 | --- | ---: | --- |
