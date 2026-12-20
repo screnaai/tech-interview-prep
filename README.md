@@ -6,7 +6,7 @@
 
 # Tech Interview Prep by Screna AI
 
-Explore 191 candidate-reported tech interview experiences from 19 companies. Read the summaries and try the original exercises here for free. Some linked source notes require a Screna account.
+Explore 300 candidate-reported tech interview experiences from 31 companies. Read the summaries and try the original exercises here for free. Some linked source notes require a Screna account.
 
 **Quick links** &nbsp; [Browse by topic](#practice-by-topic) · [Python starter](starter.py) · [Run tests](#run-the-coding-exercises) · [Study resources](resources.md) · [Contribute](CONTRIBUTING.md)
 
@@ -21,7 +21,7 @@ Explore 191 candidate-reported tech interview experiences from 19 companies. Rea
 
 ## Company guides
 
-July–November 2026. Choose a company for short summaries, individual source links and practice prompts. The counts describe this collection only.
+June–November 2026. Choose a company for short summaries, individual source links and practice prompts. The counts describe this collection only.
 
 | Company | Reports | Topics to explore |
 | --- | ---: | --- |
@@ -44,6 +44,24 @@ July–November 2026. Choose a company for short summaries, individual source li
 | [Bloomberg](companies/bloomberg.md) | 5 | Dictionary search, SQL pivots and refueling routes |
 | [Citadel](companies/citadel.md) | 4 | Streaming regression, queues and prefix sums |
 | [Optiver](companies/optiver.md) | 5 | Circular buffers, backtesting and news delivery |
+| [Salesforce](companies/salesforce.md) | 9 | Recommendations, LFU caching and dynamic programming |
+| [JPMorgan Chase](companies/jpmorgan-chase.md) | 10 | Spring Boot, distributed services and enrollment |
+| [Goldman Sachs](companies/goldman-sachs.md) | 10 | Deque implementation, linear algebra and decision trees |
+| [Hudson River Trading](companies/hudson-river-trading.md) | 9 | C++ order handling, React and indexed collections |
+| [Jane Street](companies/jane-street.md) | 10 | Probability, forecasting and interpreters |
+| [Capital One](companies/capital-one.md) | 7 | Debugging, campaign analysis and teamwork |
+| [DoorDash](companies/doordash.md) | 9 | Dispatch data, experiments and system design |
+| [PayPal](companies/paypal.md) | 10 | Fraud analytics, Java and SQL |
+| [Roblox](companies/roblox.md) | 8 | Ad auctions, rate limits and grid scans |
+| [Snowflake](companies/snowflake.md) | 10 | Graphs, concurrency and quota management |
+| [Adobe](companies/adobe.md) | 8 | Training efficiency, file processing and tree DP |
+| [Intuit](companies/intuit.md) | 9 | Conversion funnels, experiments and text parsing |
+
+### Practice across companies
+
+- **Cache policies** · Compare [Salesforce LFU](companies/salesforce.md#constant-time-lfu-cache) with [TikTok LRU](companies/tiktok.md#cache-updates) on the same access trace.
+- **Experiment design** · Choose a unit of randomization for [DoorDash](companies/doordash.md#geographic-launch-experiment), then pick a test for [Intuit](companies/intuit.md#binary-outcome-experiment).
+- **Queues** · Start with [Goldman Sachs](companies/goldman-sachs.md#string-deque), then add logical indexing for [Hudson River Trading](companies/hudson-river-trading.md#indexed-deque).
 
 **Compare two LRU interviews.** Trace a key update in [TikTok’s cache task](companies/tiktok.md#cache-updates), then use the same sequence to test [Bloomberg’s object-oriented design](companies/bloomberg.md#object-oriented-lru).
 
