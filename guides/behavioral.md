@@ -23,4 +23,6 @@ A listener should be able to repeat your decision, the constraint, your own acti
 
 </details>
 
-[All 9 companies](../README.md#company-guides) · [More interview tracks](../README.md#practice-by-topic) · [Partner mock](../plans/mock.md)
+Additional practice · [Missed internal deadline](../companies/airbnb.md#missed-internal-deadline)
+
+[All companies](../README.md#company-guides) · [More interview tracks](../README.md#practice-by-topic) · [Partner mock](../plans/mock.md)

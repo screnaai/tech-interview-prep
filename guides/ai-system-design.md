@@ -23,4 +23,6 @@ Assign one key per user intent and reuse it for retries. Show an unknown state w
 
 </details>
 
-[All 9 companies](../README.md#company-guides) · [More interview tracks](../README.md#practice-by-topic) · [Partner mock](../plans/mock.md)
+Additional practice · [Nightly pricing recommendations](../companies/airbnb.md#nightly-pricing-recommendations)
+
+[All companies](../README.md#company-guides) · [More interview tracks](../README.md#practice-by-topic) · [Partner mock](../plans/mock.md)

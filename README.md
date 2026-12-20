@@ -6,7 +6,7 @@
 
 # Tech Interview Prep by Screna AI
 
-Explore 120 candidate-reported tech interview experiences from 9 companies. Read the summaries and try the original exercises here for free. Some linked source notes require a Screna account.
+Explore 167 candidate-reported tech interview experiences from 14 companies. Read the summaries and try the original exercises here for free. Some linked source notes require a Screna account.
 
 **Quick links** &nbsp; [Browse by topic](#practice-by-topic) · [Python starter](starter.py) · [Run tests](#run-the-coding-exercises) · [Study resources](resources.md) · [Contribute](CONTRIBUTING.md)
 
@@ -34,6 +34,11 @@ July–November 2026. Choose a company for short summaries, individual source li
 | [Databricks](companies/databricks.md) | 10 | Streaming codecs, snapshot sets and distributed storage |
 | [Stripe](companies/stripe.md) | 10 | Payment states, API integration and debugging |
 | [Uber](companies/uber.md) | 10 | Grid simulation, ETA prediction and experiments |
+| [Apple](companies/apple.md) | 9 | SwiftUI image loading, traffic windows and churn prediction |
+| [Microsoft](companies/microsoft.md) | 8 | Prefix sums, email delivery SQL and AI code review |
+| [Netflix](companies/netflix.md) | 10 | React playlists, ad frequency and directory backup |
+| [LinkedIn](companies/linkedin.md) | 10 | Tree traversal, experiments and observability |
+| [Airbnb](companies/airbnb.md) | 10 | Refund allocation, nightly pricing and collaboration |
 
 **Short on time?** Try [OpenAI streaming chat](companies/openai.md#frontend), [Google FDE design](companies/google.md#fde-agent-design) or [Stripe payment states](companies/stripe.md#payment-states).
 

@@ -23,4 +23,6 @@ Raise a subclass of ValueError carrying a zero-based index. Test a valid input, 
 
 </details>
 
-[All 9 companies](../README.md#company-guides) · [More interview tracks](../README.md#practice-by-topic) · [Partner mock](../plans/mock.md)
+Additional practice · [Progressive work-hours register](../companies/airbnb.md#progressive-work-hours-register)
+
+[All companies](../README.md#company-guides) · [More interview tracks](../README.md#practice-by-topic) · [Partner mock](../plans/mock.md)

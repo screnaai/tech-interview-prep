@@ -35,4 +35,6 @@ Add another purchase for A. The result should stay the same.
 
 </details>
 
-[All 9 companies](../README.md#company-guides) · [More interview tracks](../README.md#practice-by-topic) · [Partner mock](../plans/mock.md)
+Additional practice · [A reversal in an email experiment](../companies/linkedin.md#a-reversal-in-an-email-experiment)
+
+[All companies](../README.md#company-guides) · [More interview tracks](../README.md#practice-by-topic) · [Partner mock](../plans/mock.md)
