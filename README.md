@@ -6,7 +6,7 @@
 
 # Tech Interview Prep by Screna AI
 
-Explore 167 candidate-reported tech interview experiences from 14 companies. Read the summaries and try the original exercises here for free. Some linked source notes require a Screna account.
+Explore 191 candidate-reported tech interview experiences from 19 companies. Read the summaries and try the original exercises here for free. Some linked source notes require a Screna account.
 
 **Quick links** &nbsp; [Browse by topic](#practice-by-topic) · [Python starter](starter.py) · [Run tests](#run-the-coding-exercises) · [Study resources](resources.md) · [Contribute](CONTRIBUTING.md)
 
@@ -39,6 +39,13 @@ July–November 2026. Choose a company for short summaries, individual source li
 | [Netflix](companies/netflix.md) | 10 | React playlists, ad frequency and directory backup |
 | [LinkedIn](companies/linkedin.md) | 10 | Tree traversal, experiments and observability |
 | [Airbnb](companies/airbnb.md) | 10 | Refund allocation, nightly pricing and collaboration |
+| [Tesla](companies/tesla.md) | 5 | Graph traversal, expression parsing and quality tests |
+| [TikTok](companies/tiktok.md) | 5 | Experiment sizing, cache updates and CTR analysis |
+| [Bloomberg](companies/bloomberg.md) | 5 | Dictionary search, SQL pivots and refueling routes |
+| [Citadel](companies/citadel.md) | 4 | Streaming regression, queues and prefix sums |
+| [Optiver](companies/optiver.md) | 5 | Circular buffers, backtesting and news delivery |
+
+**Compare two LRU interviews.** Trace a key update in [TikTok’s cache task](companies/tiktok.md#cache-updates), then use the same sequence to test [Bloomberg’s object-oriented design](companies/bloomberg.md#object-oriented-lru).
 
 **Short on time?** Try [OpenAI streaming chat](companies/openai.md#frontend), [Google FDE design](companies/google.md#fde-agent-design) or [Stripe payment states](companies/stripe.md#payment-states).
 
