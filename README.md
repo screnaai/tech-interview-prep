@@ -1,8 +1,16 @@
-# Tech Interview Prep by Screna AI
+[![Screna AI — Tech Interview Prep](assets/screna-banner.png)](https://www.screna.ai/?utm_source=github&utm_medium=referral&utm_campaign=tech_interview_prep&utm_content=banner)
 
-Have an interview this week? Pick a round, set a timer, and try the prompt before opening the solution. All exercises, tests and scoring guides work without a Screna account.
+<p align="center">
+  <strong><a href="plans/week.md">7-Day Plan</a> &nbsp; · &nbsp; <a href="#pick-a-round">Coding Drills</a> &nbsp; · &nbsp; <a href="practice/agent.md">AI System Design</a> &nbsp; · &nbsp; <a href="plans/mock.md">Mock Interview</a></strong>
+</p>
 
-**[Start a seven-day plan](plans/week.md) · [Practice an AI agent design](practice/agent.md) · [Run a mock interview](plans/mock.md)**
+## Tech Interview Prep
+
+Pick a company to see what a candidate reported, then try a timed exercise. All drills, tests and scoring guides are free. No account required.
+
+**Company guides** &nbsp; [Google](companies/google.md) · [Amazon](companies/amazon.md) · [Stripe](companies/stripe.md) · [Uber](companies/uber.md)
+
+**Quick links** &nbsp; [Python starter](starter.py) · [Run tests](#run-the-coding-exercises) · [Study resources](resources.md) · [Contribute](CONTRIBUTING.md)
 
 ## Pick a round
 
