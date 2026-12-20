@@ -1,22 +1,32 @@
 [![Screna AI — Tech Interview Prep](assets/screna-banner.png)](https://www.screna.ai/?utm_source=github&utm_medium=referral&utm_campaign=tech_interview_prep&utm_content=banner)
 
 <p align="center">
-  <strong><a href="plans/week.md">7-Day Plan</a> &nbsp; · &nbsp; <a href="#pick-a-round">Coding Drills</a> &nbsp; · &nbsp; <a href="practice/agent.md">AI System Design</a> &nbsp; · &nbsp; <a href="plans/mock.md">Mock Interview</a></strong>
+  <strong><a href="#company-guides">Company Guides</a> &nbsp; · &nbsp; <a href="plans/week.md">7-Day Plan</a> &nbsp; · &nbsp; <a href="#pick-a-round">Coding Drills</a> &nbsp; · &nbsp; <a href="practice/agent.md">AI System Design</a> &nbsp; · &nbsp; <a href="plans/mock.md">Mock Interview</a></strong>
 </p>
 
 ## Tech Interview Prep
 
 Pick a company to see what a candidate reported, then try a timed exercise. All drills, tests and scoring guides are free. No account required.
 
-**Company guides** &nbsp; [OpenAI](companies/openai.md) · [Google](companies/google.md) · [Amazon](companies/amazon.md) · [Stripe](companies/stripe.md) · [Uber](companies/uber.md)
-
 **Quick links** &nbsp; [Python starter](starter.py) · [Run tests](#run-the-coding-exercises) · [Study resources](resources.md) · [Contribute](CONTRIBUTING.md)
 
-## [OpenAI interview experiences · 10 reports](companies/openai.md)
+## Company guides
 
-July 2026 · Compare two key-value store interviews, trace a stale chat response, or work through a SQL conversion problem. Each summary links to its source and includes an original practice prompt.
+**120 candidate reports across 9 companies** · July–November 2026. Choose a company for short summaries, individual source links and practice prompts. The counts describe this collection only.
 
-[SWE coding](companies/openai.md#software-engineering) · [System design](companies/openai.md#system-design) · [Frontend](companies/openai.md#frontend) · [ML](companies/openai.md#machine-learning) · [Data science](companies/openai.md#data-science)
+| Company | Reports | Topics to explore |
+| --- | ---: | --- |
+| [OpenAI](companies/openai.md) | 10 | Key-value stores, video generation and streaming chat |
+| [Anthropic](companies/anthropic.md) | 10 | Stack traces, concurrency and progressive coding |
+| [Google](companies/google.md) | 20 | Graph search, intern loops and FDE design |
+| [Amazon](companies/amazon.md) | 20 | Online assessments, debugging and leadership |
+| [Meta](companies/meta.md) | 20 | Tree traversal, SQL and experiment design |
+| [NVIDIA](companies/nvidia.md) | 10 | Graphics, model evaluation and engineering decisions |
+| [Databricks](companies/databricks.md) | 10 | Streaming codecs, snapshot sets and distributed storage |
+| [Stripe](companies/stripe.md) | 10 | Payment states, API integration and debugging |
+| [Uber](companies/uber.md) | 10 | Grid simulation, ETA prediction and experiments |
+
+**Short on time?** Try [OpenAI streaming chat](companies/openai.md#frontend), [Google FDE design](companies/google.md#fde-agent-design) or [Stripe payment states](companies/stripe.md#payment-states).
 
 ## Pick a round
 
