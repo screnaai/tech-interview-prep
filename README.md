@@ -8,9 +8,15 @@
 
 Pick a company to see what a candidate reported, then try a timed exercise. All drills, tests and scoring guides are free. No account required.
 
-**Company guides** &nbsp; [Google](companies/google.md) · [Amazon](companies/amazon.md) · [Stripe](companies/stripe.md) · [Uber](companies/uber.md)
+**Company guides** &nbsp; [OpenAI](companies/openai.md) · [Google](companies/google.md) · [Amazon](companies/amazon.md) · [Stripe](companies/stripe.md) · [Uber](companies/uber.md)
 
 **Quick links** &nbsp; [Python starter](starter.py) · [Run tests](#run-the-coding-exercises) · [Study resources](resources.md) · [Contribute](CONTRIBUTING.md)
+
+## [OpenAI interview experiences · 10 reports](companies/openai.md)
+
+July 2026 · Compare two key-value store interviews, trace a stale chat response, or work through a SQL conversion problem. Each summary links to its source and includes an original practice prompt.
+
+[SWE coding](companies/openai.md#software-engineering) · [System design](companies/openai.md#system-design) · [Frontend](companies/openai.md#frontend) · [ML](companies/openai.md#machine-learning) · [Data science](companies/openai.md#data-science)
 
 ## Pick a round
 
